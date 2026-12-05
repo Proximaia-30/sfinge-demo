@@ -363,10 +363,10 @@ function frame(){
  var m=document.documentElement.scrollHeight-vh;sp.style.transform='scaleX('+(m>0?y/m:0)+')';
  if(!red){
   hs.style.transform='translateY('+(y*.2)+'px)';
-  hb.style.transform='translateY('+(y*-.06)+'px) rotate('+(y*.004)+'deg)';
+  hb.style.transform='translateY('+(y*-.06)+'px)';
   var r=ride.getBoundingClientRect(),p=clamp(-r.top/(ride.offsetHeight-vh),0,1);
-  var w=rider.offsetWidth,x=-w*.8+p*(vw+w*1.6);
-  rider.style.transform='translateX('+x+'px) rotate('+(-3+p*6)+'deg)';
+  var w=rider.offsetWidth,x=-w*1.05+p*(vw+w*1.2);
+  rider.style.transform='translate3d('+x+'px,0,0)';
   wf.style.transform='rotate('+(x/(G.fr*w)*57.2958)+'deg)';
   wr.style.transform='rotate('+(x/(G.rr*w)*57.2958)+'deg)';
   rs.style.transform='translateX('+(-p*60)+'%)';
